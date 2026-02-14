@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inknut+Antiqua:wght@400;700&family=Inter:wght@200;400;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <style rel="stylesheet" type="text/css">
+        .navbar {
+            background-color: white;
+            padding: 20px 50px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+        }
+
+        .navimg img {
+            height: 50px;
+        }
+
+        .navbar-nav {
+            margin-left: auto;
+            gap: 30px;
+        }
+
+        .nav-link {
+            color: #666;
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            position: relative;
+        }
+
+        .nav-link:hover {
+            color: #000;
+        }
+
+        .nav-link.active {
+            color: #000;
+            text-decoration: underline;
+            font-weight: bolder;
+        }
+        
+        table {
+            text-align: left;
+            margin: auto;
+            margin-top: 20px;
+            border-collapse: collapse;
+            border: 1px;
+            border-color: #000000;
+            border-style: solid;
+            padding-bottom: 50px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1); 
+        }
+        body h1 {
+            text-align: center;
+            font-size: 35px;
+        }
+
+        .general {
+            margin-left: 1335px;
+        }
+        th {
+            border: 1px;
+            border-color: #000000;
+            border-style: solid;
+            padding: 12px;
+            font-weight: bolder;
+            width: 30px;
+        }
+        td {
+            border: 1px;
+            border-color: #000000;
+            border-style: solid;
+        }
+        tr ul {
+            list-style-type: none;
+        }
+
+        .training {
+            padding-top: 15px;
+        }
+
+        .every {
+            padding-top: 15px;
+        }
+
+        .sonic {
+            padding-top: 15px;
+        }
+
+        .mr {
+            padding-top: 15px;
+            padding-bottom: 8px;
+        }
+
+        .ms {
+            padding-top: 15px;
+            padding-bottom: 8px;
+        }
+
+        .side {
+            padding-right: 15px;
+        }
+
+        .address {
+            padding-right: 20px;
+        }
+
+        .copy-text {
+            cursor: pointer;
+            font-size: 12px;
+        }
+        .copy-text:hover {
+            text-decoration: underline;
+            color:grey;
+        }
+
+        .font {
+            font-size: 15px;
+        }
+
+        .arrow-next {
+            margin-left: 20px;
+            font-size: 15px;
+            margin-top: 15px;
+        }
+
+        .arrow-next a {
+            text-decoration: none;
+            color: #0066cc;
+        }
+        
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container-fluid">
+            <a class="navimg" href="#">
+                <img src="Pictures/logo.svg" alt="NYP Logo">
+            </a>
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link" href="login_page.html">HOME</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="about_us.html">ABOUT US</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">EVENT</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">FAQ</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">SIGN UP</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">CONTACT US</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+    <div class="arrow-next">
+        <span><a href="login_page.html">HOME</a></span> &gt; <span><a href="about_us.html">ABOUT US</a></span> &gt; <span><a href="trainingDetail.html"><u>TRAINING DETAILS</u></a></span>
+        <div>
+            <span><a href="general.html">&lt; GENERAL</a></span>
+        </div>
+        <div>
+            <span><a href="team.html">&gt; TEAM</a></span>
+        </div>
+    </div>
+        
+    </div>
+
+    <h1><u>Training Details</u></h1>
+    <table>
+        <tr>
+            <th class="font">General Activities</th>
+            <td>
+                <ul>
+                    <li class="training">1. Training sessions</li>
+                    <li>2. Competitions</li>
+                </ul>
+            </td>
+            <th class="font" rowspan="3">Teacher-In-Charge</th>
+            <td rowspan="3">
+                <ul class="side">
+                    <li class="mr"><u><b>Mr John Tan</b></u></li>
+                    <li><u><b>Contact:</b></u></li>
+                    <li>
+                        📞 6783 7028
+                        <p onclick="copyText('6783 7028')" class="copy-text"><i>(Copy text)</i></p>
+                    </li>
+                    <li>
+                        john_tan@nyp.educators.edu.sg 
+                        <p onclick="copyText('john_tan@nyp.educators.edu.sg')" class="copy-text"><i>(Copy text)</i></p>
+                    </li>
+                    <p></p>
+                    <li class="ms"><u><b>Ms Sim Teo</b></u></li>
+                    <li><u><b>Contact:</b></u></li>
+                    <li>
+                        📞 6372 9272
+                        <p onclick="copyText('6372 9272')" class="copy-text"><i>(Copy text)</i></p>
+                    </li>
+                    <li>
+                        sim_teo@nyp.educators.edu.sg 
+                        <p onclick="copyText('sim_teo@nyp.educators.edu.sg')" class="copy-text"><i>(Copy text)</i></p>
+                    </li>
+                </ul>
+            </td>
+        </tr>
+
+        <tr>
+            <th class="font">Training Frequency</th>
+            <td>
+                <ul>
+                    <li class="every">Every Monday, Wednesday and Friday</li>
+                    <li>from 6.30 p.m. to 9.30 p.m.</li>
+                </ul>
+            </td>
+        </tr>
+
+        <tr>
+            <th class="font">Location</th>
+            <td>
+                <ul>
+                    <li class="sonic">Sonic Bowl | SAFRA (Punggol)</li>
+                    <p></p>
+                    <li><u><b>Address:</b></u></li>
+                    <li class="address">
+                        9 Sentul Cres, Singapore 828654, 2nd Floor
+                        <p onclick="copyText('9 Sentul Cres, Singapore 828654, 2nd Floor')" class="copy-text"><i>(Copy text)</i></p>
+                    </li>
+                </ul>
+            </td>
+        </tr>
+    </table>
+
+  <script type="text/javascript">
+    function copyText(text) {
+        navigator.clipboard.writeText(text);
+        alert("Copied: " + text);
+    }
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

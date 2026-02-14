@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School CCAs Website</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inknut+Antiqua:wght@400;700&family=Inter:wght@200;400;700&display=swap"
+        rel="stylesheet">
+    <style>
+        .logo-img {
+            height: 40px;
+            width: auto;
+        }
+
+        .active {
+            text-decoration: underline;
+            text-underline-offset: 8px;
+            text-decoration-thickness: 0.5px;
+        }
+
+        header ul li:hover a {
+            color: rgb(112, 112, 112);
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Inter', sans-serif;
+        }
+
+        #container {
+            background-image: url('projectimage/bowlingbg3.PNG');
+            background-size: cover;
+            background-position: center;
+        }
+
+        #signuppage {
+            display: flex;
+            justify-content: space-between;
+            align-items: stretch;
+        }
+
+        #signup {
+            font-family: 'Inter', sans-serif;
+            font-weight: 400;
+            font-size: 20px;
+            background-image: url(projectimage/bowlingbg3.png);
+            background-size: cover;
+            background-position: center;
+            margin: 0;
+            padding: 20px;
+        }
+
+        #signup h1 {
+            text-align: center;
+            margin-bottom: 10px;
+            font-size: 40px;
+            font-weight: 1000;
+            color: #000000;
+        }
+
+        #signup h3 {
+            text-align: center;
+            margin-top: 0;
+            font-size: 15px;
+            font-weight: 800;
+            color: #000000;
+        }
+
+        #signup p {
+            margin-bottom: 2px;
+            margin-left: 4%;
+            font-size: 18px;
+            color: #000000;
+        }
+
+        #signup input,
+        #signup select {
+            width: 100%;
+            padding: 5px 5px;
+            border-radius: 6px;
+            border: 1px solid #dedede;
+            margin-left: 4%;
+            box-sizing: border-box;
+            font-size: 15px;
+            font-weight: 400;
+            height: auto;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .formregSubmit {
+            font-family: 'Inter', sans-serif;
+            font-size: 15px;
+            font-weight: 600;
+            display: block;
+            width: 50%;
+            margin-left: 4%;
+            margin-top: 18px;
+            padding: 8px;
+            background-color: #84b1c8cc;
+            border: none;
+            border-radius: 6px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+
+        button:hover {
+            background-color: #648CA2;
+        }
+
+        #countdown {
+            font-family: "Inter", sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 30px;
+            align-items: center;
+            padding: 100px;
+        }
+
+        #countdown .time {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            font-weight: 500;
+            color: black;
+        }
+
+        #countdown .time h2 {
+            margin: 0;
+            font-size: 3.5rem;
+            font-weight: 800;
+        }
+
+        #countdown .time small {
+            display: block;
+            font-size: 1.1rem;
+            color: #000000;
+        }
+
+        #countdowntext {
+            font-family: 'Inter', sans-serif;
+            font-size: 20px;
+            font-weight: 700;
+            color: black;
+        }
+
+        #countdowntime {
+            display: flex;
+            gap: 30px;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="sticky-top p-4 bg-white" style="box-shadow: 0 4px 6px rgba(0, 0, 0,0.1);">
+        <div class="container-fluid d-flex flex-wrap align-items-center justify-content-between">
+            <a href="#" class="text-decoration-none ms-5">
+                <img src="projectimage\logo.svg" alt="logo" class="logo-img">
+            </a>
+            <nav>
+                <ul class="nav">
+                    <li class="nav-item"><a class="nav-link text-secondary fw-semibold" href="../251691P_Rianne Angela Joseph_IT1115-04 - 1/login_page.html"
+                            style="font-size: small;">HOME</a></li>
+                    <li class="nav-item"><a class="nav-link text-secondary fw-semibold" href="../251691P_Rianne Angela Joseph_IT1115-04 - 1/about_us.html"
+                            style="font-size: small;">ABOUT US</a></li>
+                    <li class="nav-item"><a class="nav-link text-secondary fw-semibold" href="../UXASS_254361E_TIOHXUANNI/event.html"
+                            style="font-size: small;">EVENT</a></li>
+                    <li class="nav-item"><a class="nav-link text-secondary fw-semibold" href="../UXASS_254361E_TIOHXUANNI/fq.html"
+                            style="font-size: small;">FAQ</a></li>
+                    <li class="nav-item"><a class="nav-link active text-secondary fw-semibold" href="signup.html"
+                            style="font-size: small;">SIGN UP</a></li>
+                    <li class="nav-item"><a class="nav-link text-secondary fw-semibold" href="contactus.html"
+                            style="font-size: small;">CONTACT US</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <div id="signup">
+        <h1 id="signuptitle">Bowling CCA Registration Form</h1>
+        <h3 id="signupsubtitle">Please fill in the form below to register. Take note of the application deadline.</h3>
+        <div id="signuppage">
+            <div id="formdetails">
+                <form id="registrationform">
+                    <p>Full Name:</p>
+                    <input type="text" id="formfullname" name="fullname" placeholder="e.g. Amelia Lim" required>
+                    <p>Class:</p>
+                    <input type="text" id="formclass" name="class" placeholder="e.g.IT2504" required>
+                    <p>Student Number:</p>
+                    <input type="text" id="formstudentNum" name="studentNum" placeholder="e.g. 123456A" required>
+                    <p>School:</p>
+                    <select id='formschool' name='school' required>
+                        <option value="" disabled selected>Select your school</option>
+                        <option value="School of Applied Science">School of Applied Science</option>
+                        <option value="School of Business Management">School of Business Management</option>
+                        <option value="School of Design & Media">School of Design & Media</option>
+                        <option value="School of Engineering">School of Engineering</option>
+                        <option value="School of Health & Social Sciences">School of Health & Social Sciences</option>
+                        <option value="School of Information Technology">School of Information Technology</option>
+                    </select>
+                    <p>Contact Number:</p>
+                    <input type="tel" id="formphoneNum" name="phoneNum" placeholder="e.g. 91234567" required>
+                    <p>Personal Email:</p>
+                    <input type="email" id="formuserEmail" name="userEmail" placeholder="e.g. amelialim123@gmail.com">
+                    <p>School Email:</p>
+                    <input type="email" id="formschEmail" name="schEmail" placeholder="e.g. 123456A@mymail.nyp.edu.sg"
+                        required>
+                    <button type="submit" class="formregSubmit">Submit</button>
+                </form>
+            </div>
+            <div id="countdown">
+                <div id="countdowntext">
+                    <h1>Registration closes in:</h1>
+                </div>
+                <div id="countdowntime">
+                    <div class="time">
+                        <h2 id="days">00</h2>
+                        <small>Days</small>
+                    </div>
+                    <div class="time">
+                        <h2 id="hours">00</h2>
+                        <small>Hours</small>
+                    </div>
+                    <div class="time">
+                        <h2 id="minutes">00</h2>
+                        <small>Minutes</small>
+                    </div>
+                    <div class="time">
+                        <h2 id="seconds">00</h2>
+                        <small>Seconds</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous">
+    </script>
+    <script>
+        const countdowntime = new Date('September 1, 2025 00:00:00').getTime();
+
+        function countdownupdate() {
+            const now = new Date().getTime();
+            const distance = countdowntime - now;
+
+            if (distance < 0) {
+                document.getElementById("days").innerText = "00";
+                document.getElementById("hours").innerText = "00";
+                document.getElementById("minutes").innerText = "00";
+                document.getElementById("seconds").innerText = "00";
+                clearInterval(interval);
+                return;
+            }
+
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            document.getElementById("days").innerText = days.toString().padStart(2, "0");
+            document.getElementById("hours").innerText = hours.toString().padStart(2, "0");
+            document.getElementById("minutes").innerText = minutes.toString().padStart(2, "0");
+            document.getElementById("seconds").innerText = seconds.toString().padStart(2, "0");
+
+        }
+        countdownupdate();
+        const interval = setInterval(countdownupdate, 1000);
+    </script>
+    <script>
+        const form = document.getElementById('registrationform');
+        const scriptURL = 'https://script.google.com/macros/s/AKfycbxbW5LvW_2S1kkMjRomyi-7xivyTe6ujN8PpQcst7pwXuCiFvE2h2Kf075XbbV84VyiUA/exec';
+
+        form.addEventListener('submit', e => {
+            e.preventDefault();
+
+            const formData = new FormData(form);
+
+            const params = new URLSearchParams();
+            for (const pair of formData.entries()) {
+                params.append(pair[0], pair[1]);
+            }
+
+            fetch(scriptURL, {
+                method: 'POST',
+                body: params,
+                mode: 'no-cors'
+            })
+                .then(() => {
+                    alert('You have successfully registered!');
+                    form.reset();
+                })
+                .catch(() => {
+                    alert('There was an error with registration, please try again.');
+                });
+        });
+    </script>
+
+</body>
+
+</html>

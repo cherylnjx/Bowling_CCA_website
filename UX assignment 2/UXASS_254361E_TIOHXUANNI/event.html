@@ -1,0 +1,978 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" type="text/css" href="style/event.css">
+    <link rel="stylesheet" type="text/css" href="style/header.css">
+</head>
+
+<body>
+    <header class="p-4 bg-white" style="box-shadow: 0 4px 6px rgba(0, 0, 0,0.1);" id="mainHeader">
+        <div class="container-fluid d-flex flex-wrap align-items-center justify-content-between">
+            <a href="#" class="text-decoration-none ms-5">
+                <img src="Image/logo.svg" alt="logo" class="logo-img">
+            </a>
+            <nav>
+                <ul class="nav">
+                    <li class="nav-item"><a class="nav-link text-secondary fw-semibold" href="../251691P_Rianne Angela Joseph_IT1115-04 - 1/login_page.html"
+                            style="font-size: small;">HOME</a></li>
+                    <li class="nav-item"><a class="nav-link text-secondary fw-semibold" href="../251691P_Rianne Angela Joseph_IT1115-04 - 1/about_us.html"
+                            style="font-size: small;">ABOUT US</a></li>
+                    <li class="nav-item"><a class="nav-link active text-secondary fw-semibold" href="event.html"
+                            style="font-size: small;">EVENT</a></li>
+                    <li class="nav-item"><a class="nav-link text-secondary fw-semibold" href="fq.html"
+                            style="font-size: small;">FAQ</a></li>
+                    <li class="nav-item"><a class="nav-link text-secondary fw-semibold" href="../cheryl - 250659L/signup.html"
+                            style="font-size: small;">SIGN UP</a></li>
+                    <li class="nav-item"><a class="nav-link text-secondary fw-semibold" href="../cheryl - 250659L/contactus.html"
+                            style="font-size: small;">CONTACT US</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="page1" id="page1">
+        <video id="introvideo" autoplay muted playsinline>
+            <source src="Image/opening1.mp4" type="video/mp4">
+            Your browser does not support the video. Please check back later.
+        </video>
+    </div>
+
+    <div class="page2" id="page2" style="padding-top: 4rem;">
+        <div>
+            <h5 class=" fw-bold fs-3" style="margin-top: 5rem; margin-left: 5rem;">5 UPCOMING EVENTS</h5>
+        </div>
+
+        <div class="album py-5 ">
+            <div class="container">
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-md-4 g-3">
+
+                    <div class="col d-flex" remindDate='2025-08-14' removeDate='2025-08-21'> <!--1-->
+                        <div class="card shadow-sm h-100 w-100 d-flex flex-column box" style="cursor: pointer;"
+                            data-bs-toggle="modal" data-bs-target="#eventDetailModal1">
+                            <div class="label"
+                                style="display: none; position: absolute; top: 10px; right: 10px; background: #f44336; color: #fff; padding: 4px 8px; font-weight: bold; border-radius: 4px;font-size: small; z-index: 10;">
+                                Registration closed</div>
+                            <div class="card-img-top d-flex flex-column justify-content-center align-items-center text-center"
+                                style="background-color: #4E85E9; height: 225px; color:#072140; padding:0 1rem;">
+                                <h1 class="fw-bold">20/8</h1>
+                                <h5 class="fw-bold">Relay Bowling</h5>
+                            </div>
+
+                            <div class="card-body m-0 flex-grow-1" style="color:#072140; font-size:small;">
+                                <p class="card-text fw-semibold">Wed 20/8/2025, 6:00 pm - 9:00 pm <br><i
+                                        class="bi bi-geo-alt me-1"></i>HomeTeamNS, Khatib<br> Event Type: Casual Fun</p>
+                                <p>Team up and take turns - it's bowling, relay style !</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="modal fade" id="eventDetailModal1" tabindex="-1" aria-labelledby="eventDetailLabel"
+                        aria-hidden="true">
+                        <div class="modal-dialog modal-lg modal-dialog-scrollable">
+                            <div class="modal-content" style="height: 500px;">
+
+                                <div class="modal-header">
+                                    <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                        aria-label="Close"></button>
+                                </div>
+
+                                <div class="modal-body" style="max-height: 90vh; overflow-y: auto;">
+
+                                    <div class="d-flex gap-4 p-3"
+                                        style="height: 250px;background-color: #072140; margin: -1rem;">
+                                        <div class="border d-flex flex-column align-items-center justify-content-center"
+                                            style="width: 80px; height: 100px; flex-shrink: 0; background-color: white;">
+                                            <span style="font-size: 2rem;font-weight: bold;">20</span>
+                                            <span style="font-size: 0.8rem;font-weight: bold;">AUG</span>
+                                            <span style="font-size: 0.8rem;">2025</span>
+                                        </div>
+                                        <div class="d-flex gap-2 w-100 justify-content-between" style="color: white;">
+                                            <div>
+                                                <h3 class="mb-4 fw-bold">Relay Bowling</h3>
+                                                <h6 class="mb-4 fw-bold">Wednesday, 20/08/2025 <span
+                                                        style="font-weight: normal;">|</span> 6:00 pm - 9:00 pm</h6>
+                                                <div class="mb-4">
+                                                    <p class="mb-0" style="font-size: 14px;">Event location</p>
+                                                    <h6 class="fw-bold mt-0"></i>HomeTeamNS, Khatib</h6>
+                                                </div>
+                                                <div class="mb-4">
+                                                    <p class="mb-0" style="font-size: 14px;">Event Type</p>
+                                                    <h6 class="fw-bold mt-0"></i>Casual Fun</h6>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+
+                                    <div class="tab-header-wrapper d-flex my-3 gap-2 justify-content-center"
+                                        style="background-color: #000000; margin-left: -1rem; margin-right: -1rem;">
+                                        <button class="tab-btn">Overview</button>
+                                        <button class="tab-btn">Schedule</button>
+                                        <button class="tab-btn">Registration Detail</button>
+                                        <button class="tab-btn">Prize</button>
+                                    </div>
+
+                                    <div id="tab-overview" class="tab-pane"><!--tab1-->
+                                        <div class="grid-container">
+                                            <div class="grid-item">
+                                                <h6 class="pt-3" style="text-decoration: underline;">Objective</h6>
+                                                <p class="pb-3">Work together as a team to complete bowling frames in
+                                                    the shortest possible time.</p>
+                                                <h6 style="text-decoration: underline;">Eligibility</h6>
+                                                <p class="pb-3">Open to members of NYP Bowling Club. Teams of 4
+                                                    required.</p>
+                                                <h6 style="text-decoration: underline;">Format of play</h6>
+                                                <p class="pb-3">- Each player in the team bowls one frame, then rotates
+                                                    to the next player.<br>- The team with the fastest completion time
+                                                    and highest score wins.</p>
+                                                <h6 style="text-decoration: underline;">Oiling Pattern</h6>
+                                                <p class="pb-3">Standard house pattern</p>
+                                            </div>
+                                        </div>
+
+                                    </div>
+
+                                    <div id="tab-schedule" class="tab-pane d-none"> <!--tab2-->
+                                        <div class="grid-container ">
+                                            <div class="grid-item">
+                                                <table class="table">
+                                                    <thead
+                                                        style="border-bottom: 4px rgb(181, 181, 181);color: rgb(39, 39, 39);">
+                                                        <tr>
+                                                            <td scope="col" style="font-weight: 550;">Time</td>
+                                                            <td scope="col" style="font-weight: 550;">Activity</td>
+                                                            <td scope="col" style="font-weight: 550;">Notes</td>
+                                                        </tr>
+                                                    </thead>
+                                                    <tbody>
+                                                        <tr>
+                                                            <td scope="row" style="font-weight: 500;">6:00 - 6:30 PM
+                                                            </td>
+                                                            <td>Sign in & Wram-up</td>
+                                                            <td>Strecth and get ready</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td scope="row" style="font-weight: 500;">6:30 - 7:30 PM
+                                                            </td>
+                                                            <td>Relay round (timed)</td>
+                                                            <td>teams complete frames as fast as possible</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td scope="row" style="font-weight: 500;">7:30 - 7:45 PM
+                                                            </td>
+                                                            <td>Break</td>
+                                                            <td>snacks provided</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td scope="row" style="font-weight: 500;">7:45 - 8:30 PM
+                                                            </td>
+                                                            <td>Final(top 4 teams)</td>
+                                                            <td>Knockout round for winners</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td scope="row" style="font-weight: 500;">8:30 - 9:00 PM
+                                                            </td>
+                                                            <td>Awards & Photos</td>
+                                                            <td>Small prizes for top 3</td>
+                                                        </tr>
+                                                    </tbody>
+                                                </table>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div id="tab-registration" class="tab-pane d-none"><!--tab3-->
+                                        <div class="grid-container">
+                                            <div class="grid-item">
+                                                <h6 class="pt-3" style="text-decoration: underline;">How to register
+                                                </h6>
+                                                <p class="pb-3">Form a team of 4 and register through your CCA teacher
+                                                </p>
+                                                <h6 style="text-decoration: underline;">Deadline</h6>
+                                                <p class="pb-3" id="deadline">13/08/2025</p>
+                                                <h6 style="text-decoration: underline;">Quota</h6>
+                                                <p class="pb-3">Unlimited teams</p>
+                                                <h6 style="text-decoration: underline;">Cancellation Policy</h6>
+                                                <p class="pb-3">Inform at least 1 week in advance</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div id="tab-prize" class="tab-pane d-none"><!--tab4-->
+                                        <div class="grid-container">
+                                            <div class="grid-item">
+                                                <h6 class="pt-3" style="text-decoration: underline;">Prizes</h6>
+                                                <p class="pb-3">Top 3 players will receive gift vouchers and special
+                                                    gift packs !!</p>
+
+                                                <p class="small">*Remember to enjoy every moment of the game, no matter
+                                                    the outcome*</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col d-flex" remindDate='2025-08-28' removeDate='2025-09-04'> <!--2-->
+                        <div class="card shadow-sm h-100 w-100 d-flex flex-column box" style="cursor: pointer;"
+                            data-bs-toggle="modal" data-bs-target="#eventDetailModal2">
+                            <div class="label"
+                                style="display: none; position: absolute; top: 10px; right: 10px; background: #f44336; color: #fff; padding: 4px 8px; font-weight: bold; border-radius: 4px;font-size: small; z-index: 10;">
+                                Registration closed</div>
+                            <div class="card-img-top d-flex flex-column justify-content-center align-items-center text-center"
+                                style="background-color: #F7B11E; height: 225px; color:#072140; padding:0 1rem;">
+                                <h1 class="fw-bold">03/9</h1>
+                                <h5 class="fw-bold">Last Pin Standing</h5>
+                            </div>
+
+                            <div class="card-body m-0 flex-grow-1" style="color:#072140; font-size:small;">
+                                <p class="card-text fw-semibold">Wed 03/9/2025, 6:00 pm - 9:00 pm <br><i
+                                        class="bi bi-geo-alt me-1"></i>HomeTeamNS, Khatib<br> Event Type: Casual Fun</p>
+                                <p>Hit all but one - sounds easy? Try it!</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="modal fade" id="eventDetailModal2" tabindex="-1" aria-labelledby="eventDetailLabel"
+                        aria-hidden="true">
+                        <div class="modal-dialog modal-lg modal-dialog-scrollable">
+                            <div class="modal-content" style="height: 500px;">
+
+                                <div class="modal-header">
+                                    <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                        aria-label="Close"></button>
+                                </div>
+
+                                <div class="modal-body" style="max-height: 90vh; overflow-y: auto;">
+
+                                    <div class="d-flex gap-4 p-3"
+                                        style="height: 250px;background-color: #072140; margin: -1rem;">
+                                        <div class="border d-flex flex-column align-items-center justify-content-center"
+                                            style="width: 80px; height: 100px; flex-shrink: 0; background-color: white;">
+                                            <span style="font-size: 2rem;font-weight: bold;">03</span>
+                                            <span style="font-size: 0.8rem;font-weight: bold;">SEP</span>
+                                            <span style="font-size: 0.8rem;">2025</span>
+                                        </div>
+                                        <div class="d-flex gap-2 w-100 justify-content-between" style="color: white;">
+                                            <div>
+                                                <h3 class="mb-4 fw-bold">Last Pin Standing</h3>
+                                                <h6 class="mb-4 fw-bold">Wednesday, 03/09/2025 <span
+                                                        style="font-weight: normal;">|</span> 6:00 pm - 9:00 pm</h6>
+                                                <div class="mb-4">
+                                                    <p class="mb-0" style="font-size: 14px;">Event location</p>
+                                                    <h6 class="fw-bold mt-0"></i>HomeTeamNS, Khatib</h6>
+                                                </div>
+                                                <div class="mb-4">
+                                                    <p class="mb-0" style="font-size: 14px;">Event Type</p>
+                                                    <h6 class="fw-bold mt-0"></i>Casual Fun</h6>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+
+                                    <div class="tab-header-wrapper d-flex my-3 gap-2 justify-content-center"
+                                        style="background-color: #000000; margin-left: -1rem; margin-right: -1rem;">
+                                        <button class="tab-btn">Overview</button>
+                                        <button class="tab-btn">Schedule</button>
+                                        <button class="tab-btn">Registration Detail</button>
+                                        <button class="tab-btn">Prize</button>
+                                    </div>
+
+                                    <div id="tab-overview" class="tab-pane"><!--tab1-->
+                                        <div class="grid-container">
+                                            <div class="grid-item">
+                                                <h6 class="pt-3" style="text-decoration: underline;">Objective</h6>
+                                                <p class="pb-3">Test your accuracy and precision by knocking down pins
+                                                    while leaving exactly one pin standing </p>
+                                                <h6 style="text-decoration: underline;">Eligibility</h6>
+                                                <p class="pb-3">Open to members of NYP Bowling Club. Players compete in
+                                                    pairs.</p>
+                                                <h6 style="text-decoration: underline;">Format of play</h6>
+                                                <p class="pb-3">- Player form pairs (teams of 2)<br>- Each player bowls
+                                                    one ball per team,consecutively.<br>- After both balls, the lane
+                                                    must have exactly one pin remaining for the attempt to be valid<br>-
+                                                    All teams perform this single round, and timing is recorded for each
+                                                    team's attempt<br>- The 5 fastest teams will qualify for knockout
+                                                    final<br>- Knockout finals proceed in single-elimination format to
+                                                    determine the winner</p>
+                                                <h6 style="text-decoration: underline;">Oiling Pattern</h6>
+                                                <p class="pb-3">Short pattern to challenge precise pin control</p>
+                                            </div>
+                                        </div>
+
+                                    </div>
+
+                                    <div id="tab-schedule" class="tab-pane d-none"> <!--tab2-->
+                                        <div class="grid-container ">
+                                            <div class="grid-item">
+                                                <table class="table">
+                                                    <thead
+                                                        style="border-bottom: 4px rgb(181, 181, 181);color: rgb(39, 39, 39);">
+                                                        <tr>
+                                                            <td scope="col" style="font-weight: 550;">Time</td>
+                                                            <td scope="col" style="font-weight: 550;">Activity</td>
+                                                            <td scope="col" style="font-weight: 550;">Notes</td>
+                                                        </tr>
+                                                    </thead>
+                                                    <tbody>
+                                                        <tr>
+                                                            <td scope="row" style="font-weight: 500;">6:00 - 6:30 PM
+                                                            </td>
+                                                            <td>Sign in & Wram-up</td>
+                                                            <td>Strecth and get ready</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td scope="row" style="font-weight: 500;">6:30 - 7:30 PM
+                                                            </td>
+                                                            <td>Qualification Round</td>
+                                                            <td>All teams bowl one round; time recorded; must leave
+                                                                exactly one pin standing</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td scope="row" style="font-weight: 500;">7:30 - 7:45 PM
+                                                            </td>
+                                                            <td>Break</td>
+                                                            <td>snacks provided</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td scope="row" style="font-weight: 500;">7:45 - 8:30 PM
+                                                            </td>
+                                                            <td>Knockout Final</td>
+                                                            <td>Top 5 fastest qualifying teams compete in
+                                                                single-elimination matches</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td scope="row" style="font-weight: 500;">8:30 - 9:00 PM
+                                                            </td>
+                                                            <td>Awards & Photos</td>
+                                                            <td>Small prizes for top 3</td>
+                                                        </tr>
+                                                    </tbody>
+                                                </table>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div id="tab-registration" class="tab-pane d-none"><!--tab3-->
+                                        <div class="grid-container">
+                                            <div class="grid-item">
+                                                <h6 class="pt-3" style="text-decoration: underline;">How to register
+                                                </h6>
+                                                <p class="pb-3">Form a team of 2 and register through your CCA teacher
+                                                </p>
+                                                <h6 style="text-decoration: underline;">Deadline</h6>
+                                                <p class="pb-3" id="deadline">27/08/2025</p>
+                                                <h6 style="text-decoration: underline;">Quota</h6>
+                                                <p class="pb-3">Unlimited teams</p>
+                                                <h6 style="text-decoration: underline;">Cancellation Policy</h6>
+                                                <p class="pb-3">Inform at least 1 week in advance</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div id="tab-prize" class="tab-pane d-none"><!--tab4-->
+                                        <div class="grid-container">
+                                            <div class="grid-item">
+                                                <h6 class="pt-3" style="text-decoration: underline;">Prizes</h6>
+                                                <p class="pb-3">Top 3 players will receive gift vouchers and special
+                                                    gift packs !!</p>
+
+                                                <p class="small">*Remember to enjoy every moment of the game, no matter
+                                                    the outcome*</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="col d-flex" removeDate='2025-09-08'> <!--3-->
+                        <div class="card shadow-sm h-100 w-100 d-flex flex-column box" style="cursor: pointer;"
+                            data-bs-toggle="modal" data-bs-target="#eventDetailModal3">
+                            <div class="card-img-top d-flex flex-column justify-content-center align-items-center text-center"
+                                style="background-color: #EA7237; height: 225px; color:#072140; padding:0 1rem;">
+                                <h1 class="fw-bold">07/9</h1>
+                                <h5 class="fw-bold">Skill Check</h5>
+                            </div>
+
+                            <div class="card-body m-0 flex-grow-1" style="color:#072140; font-size:small;">
+                                <p class="card-text fw-semibold">Sun 07/9/2025, 1:00 pm - 4:00 pm <br><i
+                                        class="bi bi-geo-alt me-1"></i>HomeTeamNS, Khatib<br> Event Type: Assessment
+                                    Game</p>
+                                <p>All member must attend. A quick check of your skills!</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="modal fade" id="eventDetailModal3" tabindex="-1" aria-labelledby="eventDetailLabel"
+                        aria-hidden="true">
+                        <div class="modal-dialog modal-lg modal-dialog-scrollable">
+                            <div class="modal-content" style="height: 500px;">
+
+                                <div class="modal-header">
+                                    <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                        aria-label="Close"></button>
+                                </div>
+
+                                <div class="modal-body" style="max-height: 90vh; overflow-y: auto;">
+
+                                    <div class="d-flex gap-4 p-3"
+                                        style="height: 250px;background-color: #072140; margin: -1rem;">
+                                        <div class="border d-flex flex-column align-items-center justify-content-center"
+                                            style="width: 80px; height: 100px; flex-shrink: 0; background-color: white;">
+                                            <span style="font-size: 2rem;font-weight: bold;">07</span>
+                                            <span style="font-size: 0.8rem;font-weight: bold;">SEP</span>
+                                            <span style="font-size: 0.8rem;">2025</span>
+                                        </div>
+                                        <div class="d-flex gap-2 w-100 justify-content-between" style="color: white;">
+                                            <div>
+                                                <h3 class="mb-4 fw-bold">Skill Check</h3>
+                                                <h6 class="mb-4 fw-bold">Sunday, 07/09/2025 <span
+                                                        style="font-weight: normal;">|</span> 1:00 pm - 4:00 pm</h6>
+                                                <div class="mb-4">
+                                                    <p class="mb-0" style="font-size: 14px;">Event location</p>
+                                                    <h6 class="fw-bold mt-0"></i>HomeTeamNS, Khatib</h6>
+                                                </div>
+                                                <div class="mb-4">
+                                                    <p class="mb-0" style="font-size: 14px;">Event Type</p>
+                                                    <h6 class="fw-bold mt-0"></i>Assessment</h6>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+
+                                    <div class="tab-header-wrapper d-flex my-3 gap-2 justify-content-center"
+                                        style="background-color: #000000; margin-left: -1rem; margin-right: -1rem;">
+                                        <button class="tab-btn">Overview</button>
+                                        <button class="tab-btn">Schedule</button>
+                                        <button class="tab-btn">Registration Detail</button>
+                                        <button class="tab-btn">Prize</button>
+                                    </div>
+
+                                    <div id="tab-overview" class="tab-pane"><!--tab1-->
+                                        <div class="grid-container">
+                                            <div class="grid-item">
+                                                <h6 class="pt-3" style="text-decoration: underline;">Objective</h6>
+                                                <p class="pb-3">Showcase your mastery of various bowling techniques and
+                                                    challenge</p>
+                                                <h6 style="text-decoration: underline;">Eligibility</h6>
+                                                <p class="pb-3">Open to members only, attendance is mandatory</p>
+                                                <h6 style="text-decoration: underline;">Format of play</h6>
+                                                <p class="pb-3">- Player complete a series of skill-based
+                                                    challenges<br>- Each challenge has a point value, a score of 50 or
+                                                    above is considered a pass.</p>
+                                                <h6 style="text-decoration: underline;">Oiling Pattern</h6>
+                                                <p class="pb-3">Modified house pattern for varied difficulty</p>
+                                            </div>
+                                        </div>
+
+                                    </div>
+
+                                    <div id="tab-schedule" class="tab-pane d-none"> <!--tab2-->
+                                        <div class="grid-container ">
+                                            <div class="grid-item">
+                                                <table class="table">
+                                                    <thead
+                                                        style="border-bottom: 4px rgb(181, 181, 181);color: rgb(39, 39, 39);">
+                                                        <tr>
+                                                            <td scope="col" style="font-weight: 550;">Time</td>
+                                                            <td scope="col" style="font-weight: 550;">Activity</td>
+                                                            <td scope="col" style="font-weight: 550;">Notes</td>
+                                                        </tr>
+                                                    </thead>
+                                                    <tbody>
+                                                        <tr>
+                                                            <td scope="row" style="font-weight: 500;">1:00 - 1:15 PM
+                                                            </td>
+                                                            <td>Sign in & Wram-up</td>
+                                                            <td>Strecth and get ready</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td scope="row" style="font-weight: 500;">1:15 - 3:30 PM
+                                                            </td>
+                                                            <td>Skill station</td>
+                                                            <td>Rotate through bowling challenge</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td scope="row" style="font-weight: 500;">3:30 - 4:00 PM
+                                                            </td>
+                                                            <td>Prize ceremony</td>
+                                                            <td>Small prizes awarded to passing player</td>
+                                                        </tr>
+                                                    </tbody>
+                                                </table>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div id="tab-registration" class="tab-pane d-none"><!--tab3-->
+                                        <div class="grid-container">
+                                            <div class="grid-item">
+                                                <p class="py-3">No prior registration required, all member must attend
+                                                    and sign in on site</p>
+
+                                                <h6 style="text-decoration: underline;">Absence Policy</h6>
+                                                <p class="pb-3">if unable to attend, please inform incharge teacher to
+                                                    arrange a makeup session</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div id="tab-prize" class="tab-pane d-none"><!--tab4-->
+                                        <div class="grid-container">
+                                            <div class="grid-item">
+                                                <h6 class="pt-3" style="text-decoration: underline;">Prizes</h6>
+                                                <p class="pb-3">Passing player will receive gift vouchers and special
+                                                    gift packs !!</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col d-flex" remindDate='2025-09-18' removeDate='2025-09-25'> <!--4-->
+                        <div class="card shadow-sm h-100 w-100 d-flex flex-column box" style="cursor: pointer;"
+                            data-bs-toggle="modal" data-bs-target="#eventDetailModal4">
+                            <div class="label"
+                                style="display: none; position: absolute; top: 10px; right: 10px; background: #f44336; color: #fff; padding: 4px 8px; font-weight: bold; border-radius: 4px;font-size: small; z-index: 10;">
+                                Registration closed</div>
+                            <div class="card-img-top d-flex flex-column justify-content-center align-items-center text-center"
+                                style="background-color:#8F81EA; height: 225px; color:#072140; padding:0 1rem;">
+                                <h1 class="fw-bold">24/9</h1>
+                                <h5 class="fw-bold">Blindfold Bowling Challenge</h5>
+                            </div>
+
+                            <div class="card-body m-0 flex-grow-1" style="color:#072140; font-size:small;">
+                                <p class="card-text fw-semibold">Wed 24/9/2025, 6:00 pm - 9:00 pm <br><i
+                                        class="bi bi-geo-alt me-1"></i>HomeTeamNS, Khatib<br> Event Type: Casual Fun</p>
+                                <p>Let's see how you bowl without seeing!</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="modal fade" id="eventDetailModal4" tabindex="-1" aria-labelledby="eventDetailLabel"
+                        aria-hidden="true">
+                        <div class="modal-dialog modal-lg modal-dialog-scrollable">
+                            <div class="modal-content" style="height: 500px;">
+
+                                <div class="modal-header">
+                                    <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                        aria-label="Close"></button>
+                                </div>
+
+                                <div class="modal-body" style="max-height: 90vh; overflow-y: auto;">
+
+                                    <div class="d-flex gap-4 p-3"
+                                        style="height: 250px;background-color: #072140; margin: -1rem;">
+                                        <div class="border d-flex flex-column align-items-center justify-content-center"
+                                            style="width: 80px; height: 100px; flex-shrink: 0; background-color: white;">
+                                            <span style="font-size: 2rem;font-weight: bold;">24</span>
+                                            <span style="font-size: 0.8rem;font-weight: bold;">SEP</span>
+                                            <span style="font-size: 0.8rem;">2025</span>
+                                        </div>
+                                        <div class="d-flex gap-2 w-100 justify-content-between" style="color: white;">
+                                            <div>
+                                                <h3 class="mb-4 fw-bold">Blindfold Bowling Challenge</h3>
+                                                <h6 class="mb-4 fw-bold">Wednesday, 24/09/2025 <span
+                                                        style="font-weight: normal;">|</span> 6:00 pm - 9:00 pm</h6>
+                                                <div class="mb-4">
+                                                    <p class="mb-0" style="font-size: 14px;">Event location</p>
+                                                    <h6 class="fw-bold mt-0"></i>HomeTeamNS, Khatib</h6>
+                                                </div>
+                                                <div class="mb-4">
+                                                    <p class="mb-0" style="font-size: 14px;">Event Type</p>
+                                                    <h6 class="fw-bold mt-0"></i>Casual Fun</h6>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+
+                                    <div class="tab-header-wrapper d-flex my-3 gap-2 justify-content-center"
+                                        style="background-color: #000000; margin-left: -1rem; margin-right: -1rem;">
+                                        <button class="tab-btn">Overview</button>
+                                        <button class="tab-btn">Schedule</button>
+                                        <button class="tab-btn">Registration Detail</button>
+                                        <button class="tab-btn">Prize</button>
+                                    </div>
+
+                                    <div id="tab-overview" class="tab-pane"><!--tab1-->
+                                        <div class="grid-container">
+                                            <div class="grid-item">
+                                                <h6 class="pt-3" style="text-decoration: underline;">Objective</h6>
+                                                <p class="pb-3">Experience the fun and difficulty of bowling without
+                                                    sight, relying on guidance and muscle memory.</p>
+                                                <h6 style="text-decoration: underline;">Eligibility</h6>
+                                                <p class="pb-3">Open to members of NYP Bowling Club, group in pair</p>
+                                                <h6 style="text-decoration: underline;">Format of play</h6>
+                                                <p class="pb-3">- Players bowl waering a blindfold, guided by a
+                                                    teammate's voice<br>- Scores are based on 3 blindfolded frames per
+                                                    player.</p>
+                                                <h6 style="text-decoration: underline;">Oiling Pattern</h6>
+                                                <p class="pb-3">Standard house pattern</p>
+                                            </div>
+                                        </div>
+
+                                    </div>
+
+                                    <div id="tab-schedule" class="tab-pane d-none"> <!--tab2-->
+                                        <div class="grid-container ">
+                                            <div class="grid-item">
+                                                <table class="table">
+                                                    <thead
+                                                        style="border-bottom: 4px rgb(181, 181, 181);color: rgb(39, 39, 39);">
+                                                        <tr>
+                                                            <td scope="col" style="font-weight: 550;">Time</td>
+                                                            <td scope="col" style="font-weight: 550;">Activity</td>
+                                                            <td scope="col" style="font-weight: 550;">Notes</td>
+                                                        </tr>
+                                                    </thead>
+                                                    <tbody>
+                                                        <tr>
+                                                            <td scope="row" style="font-weight: 500;">6:00 - 6:30 PM
+                                                            </td>
+                                                            <td>Sign in & Wram-up</td>
+                                                            <td>Strecth and get ready</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td scope="row" style="font-weight: 500;">6:30 - 7:30 PM
+                                                            </td>
+                                                            <td>Preliminary Rounds</td>
+                                                            <td>3 blindfolded frames per player</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td scope="row" style="font-weight: 500;">7:30 - 7:45 PM
+                                                            </td>
+                                                            <td>Break</td>
+                                                            <td>snacks provided</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td scope="row" style="font-weight: 500;">7:45 - 8:30 PM
+                                                            </td>
+                                                            <td>Final (top5)</td>
+                                                            <td>Final rounds for best performers</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td scope="row" style="font-weight: 500;">8:30 - 9:00 PM
+                                                            </td>
+                                                            <td>Awards & Photos</td>
+                                                            <td>Present prizes and take photos</td>
+                                                        </tr>
+                                                    </tbody>
+                                                </table>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div id="tab-registration" class="tab-pane d-none"><!--tab3-->
+                                        <div class="grid-container">
+                                            <div class="grid-item">
+                                                <h6 class="pt-3" style="text-decoration: underline;">How to register
+                                                </h6>
+                                                <p class="pb-3">Form a team of 2 and register through your CCA teacher
+                                                </p>
+                                                <h6 style="text-decoration: underline;">Deadline</h6>
+                                                <p class="pb-3" id="deadline">17/09/2025</p>
+                                                <h6 style="text-decoration: underline;">Quota</h6>
+                                                <p class="pb-3">Unlimited</p>
+                                                <h6 style="text-decoration: underline;">Cancellation Policy</h6>
+                                                <p class="pb-3">Inform at least 1 week in advance</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div id="tab-prize" class="tab-pane d-none"><!--tab4-->
+                                        <div class="grid-container">
+                                            <div class="grid-item">
+                                                <h6 class="pt-3" style="text-decoration: underline;">Prizes</h6>
+                                                <p class="pb-3">Fun gift packs for top 3 and 'Best Guide' award</p>
+
+                                                <p class="small">*Remember to enjoy every moment of the game, no matter
+                                                    the outcome*</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="col d-flex" remindDate='2025-10-03' removeDate='2025-10-10'> <!--5-->
+                        <div class="card shadow-sm h-100 w-100 d-flex flex-column box" style="cursor: pointer;"
+                            data-bs-toggle="modal" data-bs-target="#eventDetailModal5">
+                            <div class="label"
+                                style="display: none; position: absolute; top: 10px; right: 10px; background: #f44336; color: #fff; padding: 4px 8px; font-weight: bold; border-radius: 4px;font-size: small; z-index: 10;">
+                                Registration closed</div>
+                            <div class="card-img-top d-flex flex-column justify-content-center align-items-center text-center"
+                                style="background-color: #4E85E9; height: 225px; color:#072140; padding:0 1rem;">
+                                <h1 class="fw-bold">09/10</h1>
+                                <h5 class="fw-bold">Youth Superbowl</h5>
+                            </div>
+
+                            <div class="card-body m-0 flex-grow-1" style="color:#072140; font-size:small;">
+                                <p class="card-text fw-semibold">Wed 09/10/2025, 1:00 pm - 5:00 pm <br><i
+                                        class="bi bi-geo-alt me-1"></i>HomeTeamNS, Khatib<br> Event Type: Casual Fun</p>
+                                <p>Join other youths for a fun bowling match !</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="modal fade" id="eventDetailModal5" tabindex="-1" aria-labelledby="eventDetailLabel"
+                        aria-hidden="true">
+                        <div class="modal-dialog modal-lg modal-dialog-scrollable">
+                            <div class="modal-content" style="height: 500px;">
+
+                                <div class="modal-header">
+                                    <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                        aria-label="Close"></button>
+                                </div>
+
+                                <div class="modal-body" style="max-height: 90vh; overflow-y: auto;">
+
+                                    <div class="d-flex gap-4 p-3"
+                                        style="height: 250px;background-color: #072140; margin: -1rem;">
+                                        <div class="border d-flex flex-column align-items-center justify-content-center"
+                                            style="width: 80px; height: 100px; flex-shrink: 0; background-color: white;">
+                                            <span style="font-size: 2rem;font-weight: bold;">09</span>
+                                            <span style="font-size: 0.8rem;font-weight: bold;">OCT</span>
+                                            <span style="font-size: 0.8rem;">2025</span>
+                                        </div>
+                                        <div class="d-flex gap-2 w-100 justify-content-between" style="color: white;">
+                                            <div>
+                                                <h3 class="mb-4 fw-bold">Youth Superbowl</h3>
+                                                <h6 class="mb-4 fw-bold">Wednesday, 09/10/2025 <span
+                                                        style="font-weight: normal;">|</span> 1:00 pm - 5:00 pm</h6>
+                                                <div class="mb-4">
+                                                    <p class="mb-0" style="font-size: 14px;">Event location</p>
+                                                    <h6 class="fw-bold mt-0"></i>HomeTeamNS, Khatib</h6>
+                                                </div>
+                                                <div class="mb-4">
+                                                    <p class="mb-0" style="font-size: 14px;">Event Type</p>
+                                                    <h6 class="fw-bold mt-0"></i>Casual Fun</h6>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+
+                                    <div class="tab-header-wrapper d-flex my-3 gap-2 justify-content-center"
+                                        style="background-color: #000000; margin-left: -1rem; margin-right: -1rem;">
+                                        <button class="tab-btn">Overview</button>
+                                        <button class="tab-btn">Schedule</button>
+                                        <button class="tab-btn">Registration Detail</button>
+                                        <button class="tab-btn">Prize</button>
+                                    </div>
+
+                                    <div id="tab-overview" class="tab-pane"><!--tab1-->
+                                        <div class="grid-container">
+                                            <div class="grid-item">
+                                                <h6 class="pt-3" style="text-decoration: underline;">Objective</h6>
+                                                <p class="pb-3">Have fun and enjoy a casual bowling match with other
+                                                    member</p>
+                                                <h6 style="text-decoration: underline;">Eligibility</h6>
+                                                <p class="pb-3">Open to members of NYP Bowling Club.</p>
+                                                <h6 style="text-decoration: underline;">Format of play</h6>
+                                                <p class="pb-3">Each player will play 3 preliminary games. The top 5
+                                                    players from the preliminaries will advance to the finals, which
+                                                    will be conducteed in a single-elimination knockout format.</p>
+                                                <h6 style="text-decoration: underline;">Oiling Pattern</h6>
+                                                <p class="pb-3">Member from NYP bowling club</p>
+                                            </div>
+                                        </div>
+
+                                    </div>
+
+                                    <div id="tab-schedule" class="tab-pane d-none"> <!--tab2-->
+                                        <div class="grid-container ">
+                                            <div class="grid-item">
+                                                <table class="table">
+                                                    <thead
+                                                        style="border-bottom: 4px rgb(181, 181, 181);color: rgb(39, 39, 39);">
+                                                        <tr>
+                                                            <td scope="col" style="font-weight: 550;">Time</td>
+                                                            <td scope="col" style="font-weight: 550;">Activity</td>
+                                                            <td scope="col" style="font-weight: 550;">Notes</td>
+                                                        </tr>
+                                                    </thead>
+                                                    <tbody>
+                                                        <tr>
+                                                            <td scope="row" style="font-weight: 500;">1:00 - 1:30 PM
+                                                            </td>
+                                                            <td>Sign in & Wram-up</td>
+                                                            <td>Strecth and get ready</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td scope="row" style="font-weight: 500;">1:30 - 2:30 PM
+                                                            </td>
+                                                            <td>Preliminary Games</td>
+                                                            <td>3 games per player</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td scope="row" style="font-weight: 500;">2:30 - 3:00 PM
+                                                            </td>
+                                                            <td>Break</td>
+                                                            <td>snacks provided</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td scope="row" style="font-weight: 500;">3:00 - 4:30 PM
+                                                            </td>
+                                                            <td>Final(top 5)</td>
+                                                            <td>single-elimination</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td scope="row" style="font-weight: 500;">4:30 - 5:00 PM
+                                                            </td>
+                                                            <td>Awards & Photos</td>
+                                                            <td>Small prizes for top 3</td>
+                                                        </tr>
+                                                    </tbody>
+                                                </table>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div id="tab-registration" class="tab-pane d-none"><!--tab3-->
+                                        <div class="grid-container">
+                                            <div class="grid-item">
+                                                <h6 class="pt-3" style="text-decoration: underline;">How to register
+                                                </h6>
+                                                <p class="pb-3">Apply through your CCA teacher during regular activities
+                                                </p>
+                                                <h6 style="text-decoration: underline;">Deadline</h6>
+                                                <p class="pb-3" id="deadline">02/10/2025</p>
+                                                <h6 style="text-decoration: underline;">Quota</h6>
+                                                <p class="pb-3">Unlimited Participants</p>
+                                                <h6 style="text-decoration: underline;">Cancellation Policy</h6>
+                                                <p class="pb-3">Please inform incharge teacher at least one week in
+                                                    advance if you need to cancel</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div id="tab-prize" class="tab-pane d-none"><!--tab4-->
+                                        <div class="grid-container">
+                                            <div class="grid-item">
+                                                <h6 class="pt-3" style="text-decoration: underline;">Prizes</h6>
+                                                <p class="pb-3">Top 3 players will receive gift vouchers and special
+                                                    gift packs !!</p>
+
+                                                <p class="small">*Remember to enjoy every moment of the game, no matter
+                                                    the outcome*</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+
+
+
+                        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+                            integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+                            crossorigin="anonymous"></script>
+
+                        <script>
+                            document.addEventListener('DOMContentLoaded', function () {
+                                var video = document.getElementById('introvideo');
+                                var header = document.getElementById('mainHeader');
+                                var page1 = document.getElementById('page1');
+
+                                var left = false;
+
+                                var observer = new IntersectionObserver(function (entries) {
+                                    entries.forEach(entry => {
+                                        if (!entry.isIntersecting) {
+                                            left = true;
+                                        }
+                                    });
+                                }, { threshold: 0.5 });
+
+                                observer.observe(page1)
+
+                                video.addEventListener('ended', function () {
+                                    header.classList.add('visible');
+
+                                    if (!left) {
+                                        var page2 = document.getElementById('page2');
+                                        page2.scrollIntoView({ behavior: 'smooth' })
+                                    }
+                                });
+
+                                if (video) {
+                                    video.play();
+                                }
+
+
+
+                                document.querySelectorAll('.modal').forEach(modal => {
+                                    var tabButtons = modal.querySelectorAll('.tab-btn');
+                                    var tabContents = modal.querySelectorAll('.tab-pane');
+
+                                    tabButtons.forEach((btn, i) => {
+                                        btn.classList.toggle('active', i === 0);
+                                    });
+                                    tabContents.forEach((content, i) => {
+                                        if (i === 0) {
+                                            content.classList.remove('d-none');
+                                            content.classList.add('show')
+                                        } else {
+                                            content.classList.add('d-none');
+                                            content.classList.remove('show');
+                                        }
+                                    });
+
+                                    tabButtons.forEach((btn, index) => {
+                                        btn.addEventListener('click', () => {
+                                            tabButtons.forEach(b => b.classList.remove('active'));
+                                            tabContents.forEach(c => {
+                                                c.classList.add('d-none');
+                                                c.classList.remove('show');
+                                            });
+
+                                            btn.classList.add('active');
+                                            tabContents[index].classList.remove('d-none');
+                                            tabContents[index].classList.add('show')
+                                        });
+                                    });
+                                });
+
+
+
+
+                                document.querySelectorAll('[remindDate]').forEach(el => {
+                                    var remindDate = new Date(el.getAttribute('remindDate'));
+                                    var removeDate = new Date(el.getAttribute('removeDate'));
+                                    var now = new Date();
+
+                                    if (now >= remindDate) {
+                                        var label = el.querySelector('.label');
+                                        if (label) label.style.display = 'block';
+                                    }
+
+                                    if (now >= removeDate) {
+                                        el.remove();
+                                    }
+                                });
+                            });
+                        </script>
+
+</body>
+
+</html>

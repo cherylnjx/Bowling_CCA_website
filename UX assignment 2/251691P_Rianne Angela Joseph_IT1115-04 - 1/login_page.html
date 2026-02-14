@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NYP|Co-Curricular Activities</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inknut+Antiqua:wght@400;700&family=Inter:wght@200;400;700&display=swap"
+    rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+  <style rel="stylesheet" type="text/css">
+
+    .navbar {
+        background-color: white;
+        padding: 20px 50px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    }
+
+    .navimg img {
+        height: 50px;
+    }
+
+    .navbar-nav {
+        margin-left: auto;
+        gap: 30px;
+    }
+
+    .nav-link {
+        color: #666;
+        font-size: 14px;
+        font-weight: 600;
+        letter-spacing: 0.5px;
+        text-transform: uppercase;
+        position: relative;
+    }
+
+    .nav-link:hover {
+        color: #000;
+    }
+
+    .nav-link.active {
+        color: #000;
+        text-decoration: underline;
+        font-weight: bolder;
+    }
+
+    .carousel-item img{
+      width:100%;
+      height:70vh;           
+      object-fit:cover;
+    }
+
+    .carousel-item::before{
+      content:"";
+      position:absolute; inset:0;
+      background:rgba(0,0,0,.25);
+    }
+    .carousel-item img {
+      width: 100%;
+      height: 90vh;      
+      object-fit: cover; 
+    }
+    .carousel-caption .btn {
+      border-radius: 20px;
+      background-color:#FFFFFF;
+      color:#060606;
+      width: 200px;
+      height: 75px;
+      padding: 20px;
+    }
+    .carousel-caption .btn:hover {
+      background-color: #c9c8c8;
+      color:#fdfafa;
+    }
+    .fw-bold {
+      margin-top: -500px;
+      font-size: 75px;
+    }
+
+    .fw-bold-two {
+      font-size: 35px;
+    }
+
+  </style>
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container-fluid">
+            <a class="navimg" href="#">
+                <img src="Pictures/logo.svg" alt="NYP Logo">
+            </a>
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link active" href="login_page.html">HOME</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="about_us.html">ABOUT US</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="../UXASS_254361E_TIOHXUANNI/event.html">EVENT</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="../UXASS_254361E_TIOHXUANNI/fq.html">FAQ</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="../cheryl - 250659L/signup.html">SIGN UP</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="../cheryl - 250659L/contactus.html">CONTACT US</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <div id="myCarousel" class="carousel slide mb-6 pointer-event" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="Pictures/Bowling picture.png" alt="Pins background">
+        <div class="container">
+          <div class="carousel-caption">
+            <h1 class="fw-bold">NYP BOWLING CLUB</h1>
+            <p class="fw-bold-two">Connect, Share and Grow with us</p>
+            <p><a class="btn btn-lg btn-primary" href="../cheryl - 250659L/signup.html" onclick="btn()">JOIN US!</a></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <img src="Pictures/bowling players.jpg" alt="Team photo">
+        <div class="container">
+          <div class="carousel-caption">
+            <h1 class="fw-bold">NYP BOWLING CLUB</h1>
+            <p class="fw-bold-two">Connect, Share and Grow with us</p>
+            <p><a class="btn btn-lg btn-primary" href="../cheryl - 250659L/signup.html" onclick="btn()">JOIN US!</a></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <img src="Pictures/bowling-237905_1280.jpg" alt="Bowling balls">
+        <div class="container">
+          <div class="carousel-caption">
+            <h1 class="fw-bold">NYP BOWLING CLUB</h1>
+            <p class="fw-bold-two">Connect, Share and Grow with us</p>
+            <p><a class="btn btn-lg btn-primary" href="../cheryl - 250659L/signup.html" onclick="btn()">JOIN US!</a></p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#myCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#myCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+
+  <script type="text/javascript">
+    function btn() {
+      alert("You will now enter the Sign Up page for Bowling CCA.");
+      window.location.href = "#"; 
+    }
+  </script>
+
+</body>
+
+</html>

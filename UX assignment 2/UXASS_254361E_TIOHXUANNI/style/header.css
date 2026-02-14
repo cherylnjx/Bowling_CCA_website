@@ -1,0 +1,12 @@
+.logo-img{
+    height: 40px;
+    width: auto;
+}
+
+.active{
+    text-decoration: underline;
+    text-underline-offset: 8px;
+    text-decoration-thickness: 0.5px;
+}
+
+header ul li:hover a {color: rgb(112, 112, 112) !important;}

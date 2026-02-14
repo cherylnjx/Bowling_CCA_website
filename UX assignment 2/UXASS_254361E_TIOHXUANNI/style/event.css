@@ -1,0 +1,94 @@
+body,html{
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+}
+
+.page1{
+    height: 100vh;
+    width: 100vw;
+    position: relative;
+    background-color: white;
+}
+
+
+.page2{
+    background-image:url("../Image/background.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    transition: opacity 1s ease;
+    opacity: 0;
+    pointer-events: none;
+}
+
+header.visible{
+    opacity: 1;
+    pointer-events: auto;
+}
+
+video{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card,.card-img-top{
+    border-radius: 0 !important;
+}
+
+.box{
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    will-change: transform,box-shadow;
+}
+
+.box:hover{
+    transform: scale(1.03) translateY(-2px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.tab-btn{
+    background-color: #000000;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    
+}
+
+.tab-btn.active{
+    box-shadow: inset 0 2px 0 0 white;
+    text-decoration:none !important ;
+}
+
+.tab-btn:hover{
+    color: rgb(181, 181, 181);
+}
+
+.grid-container{
+    display: grid;
+    grid-template-columns: 1fr;
+    justify-items: center;
+}
+
+.grid-item{
+    width: 100%;
+    max-width: 550px;
+}
+
+.table{
+    width: 100%;
+}
+
+table td:nth-child(1),
+table th:nth-child(1){
+    width: 130px;
+    white-space: nowrap;
+}
